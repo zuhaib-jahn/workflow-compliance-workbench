@@ -1,0 +1,7 @@
+# Invoice approval with separation of duty
+steps: EnterInvoice, ApprovePayment, ReleaseFunds
+users: Alice, Bob
+auth: EnterInvoice=Alice, Bob
+auth: ApprovePayment=Bob
+auth: ReleaseFunds=Alice, Bob
+sod: EnterInvoice, ApprovePayment

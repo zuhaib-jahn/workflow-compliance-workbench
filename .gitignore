@@ -1,0 +1,18 @@
+target/
+.idea/
+.vscode/
+.classpath
+.project
+.settings/
+*.iml
+*.log
+.DS_Store
+Thumbs.db
+
+# Workflows saved through the desktop interface are local user data.
+saved-workflows/
+
+# Keep reference outputs, but ignore newly generated experiment CSV files.
+results/*.csv
+!results/reference/
+!results/reference/*.csv

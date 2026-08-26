@@ -1,0 +1,7 @@
+# Payment release with binding of duty
+steps: ApprovePayment, ReleaseFunds, AuditRecord
+users: Alice, Bob
+auth: ApprovePayment=Bob
+auth: ReleaseFunds=Alice, Bob
+auth: AuditRecord=Alice, Bob
+bod: ApprovePayment, ReleaseFunds

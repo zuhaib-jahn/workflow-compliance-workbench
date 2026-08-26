@@ -1,0 +1,6 @@
+# Unsatisfiable workflow because one user must do both steps
+steps: CreatePayment, ApprovePayment
+users: Bob
+auth: CreatePayment=Bob
+auth: ApprovePayment=Bob
+sod: CreatePayment, ApprovePayment
